@@ -33,6 +33,15 @@ Meu trabalho de QA no dia a dia está em repositórios privados. Este projeto mo
 
 A estratégia completa, com riscos, prioridades e técnicas aplicadas, está no [plano de testes](docs/plano-de-testes.md).
 
+## Bugs encontrados
+
+Achados dos testes exploratórios, com passos, evidências e impacto:
+
+| Id | Camada | Severidade | Resumo |
+|---|---|---|---|
+| [BUG-001](docs/bugs/BUG-001-imagem-do-produto-salva-caminho-falso.md) | Web | Média | Cadastro de produto pela tela salva `C:\fakepath\...` no lugar da imagem |
+| [BUG-002](docs/bugs/BUG-002-campo-imagem-fora-da-documentacao.md) | API | Baixa | API aceita `imagem` em produtos, mas a documentação proíbe campos extras |
+
 ## Decisões de projeto
 
 - **Pirâmide de testes:** as regras de negócio são cobertas na API, que é rápida e estável; o E2E fica para as jornadas que o usuário faz de ponta a ponta.
@@ -79,7 +88,7 @@ O [GitHub Actions](.github/workflows/tests.yml) roda a checagem de tipos e os te
 
 ## Próximos passos
 
-- [ ] Testes exploratórios com relatórios em `docs/bugs/`
+- [x] Testes exploratórios com relatórios em `docs/bugs/`
 - [ ] Coleção Postman rodando com Newman no CI
 - [ ] Testes de carga com k6 numa instância local do ServeRest
 - [ ] Testes mobile com Maestro

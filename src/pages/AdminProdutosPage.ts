@@ -8,7 +8,7 @@ export class AdminProdutosPage {
     await this.page.goto('/admin/cadastrarprodutos');
   }
 
-  // Sem imagem: o envio de imagem é investigado nos testes exploratórios.
+  // Sem imagem: o upload pela tela não funciona (docs/bugs/BUG-001).
   async cadastrar(product: NewProduct) {
     await this.page.getByTestId('nome').fill(product.nome);
     await this.page.getByTestId('preco').fill(String(product.preco));
